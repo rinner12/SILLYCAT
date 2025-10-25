@@ -1,0 +1,10 @@
+Windows
+Download Python: https://www.python.org/
+Shift Right Click -> Open Powershell window here
+Python3 LMArenaProxy.py
+Pip install -r requirements.txt
+It'll tell you what to do from there, but in case
+You have to install Tampermonkey: https://www.tampermonkey.net/
+Create a script with the copied contents of LMArenaProxy.js: https://hibbard.eu/tampermonkey-tutorial/
+You have to keep your browser open to LMArena.ai while it runs, if it has a checkmark in the title that means you're connected
+Errors / blank replies usually mean rate limiting or you have to go do the captcha on the website OR you need to re-run the setup (capture new message ID)
